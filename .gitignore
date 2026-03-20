@@ -30,3 +30,12 @@ bash.exe.stackdump
 # Index files
 whoosh_index/
 search_index/
+
+# Virtual environments (all levels)
+**/.venv/
+**/venv/
+**/env/
+
+# Data files
+data/
+**/*.db
